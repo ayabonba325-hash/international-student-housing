@@ -21,8 +21,8 @@ header{position:sticky;top:0;z-index:10;background:white;box-shadow:0 3px 18px #
 .hero .eyebrow{color:#91c3ff}.hero h1{font-size:clamp(42px,6vw,70px);line-height:1.08;margin:20px 0}
 .hero p{max-width:550px;color:#e2eaf4}.search{margin-top:30px;padding:12px;background:white;border-radius:10px;display:flex;gap:10px;max-width:650px}
 .search select{flex:1;min-width:0;border:0;padding:12px;background:white}.search button{border:0;border-radius:7px;padding:12px 24px;background:var(--blue);color:white;font-weight:bold}
-section{padding:85px 0}.light{background:var(--light)}.heading{max-width:650px;margin-bottom:38px}
-.heading h2{font-size:clamp(30px,4vw,43px);line-height:1.2;margin:12px 0}.heading p,.step p{color:var(--grey)}
+section{padding:85px 0}section[id]{scroll-margin-top:100px}.light{background:var(--light)}.heading{max-width:650px;margin-bottom:38px}
+.heading h2{font-size:clamp(30px,4vw,43px);line-height:1.2;margin:12px 0}.heading p,.step p{color:var(--grey)}.step{min-width:0}.step p{margin:6px 0 14px;overflow-wrap:anywhere}.step .primary{display:inline-block;margin-top:2px;line-height:1.35}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{background:white;border:1px solid #e8edf3;border-radius:12px;overflow:hidden;transition:.3s}
 .card:hover{transform:translateY(-5px);box-shadow:0 15px 35px #10243b12}.card img{width:100%;height:220px;object-fit:cover}
 .info{padding:20px}.info h3{font-size:19px}.muted{font-size:13px;color:var(--grey)}.price{color:var(--blue);font-weight:800;margin:12px 0}
@@ -139,4 +139,3 @@ document.getElementById('searchForm').addEventListener('submit',e=>{e.preventDef
 document.getElementById('year').textContent=new Date().getFullYear();
 </script>
 </body></html>
- 
