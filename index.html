@@ -76,7 +76,7 @@ header{
   position:relative;
   background:
     linear-gradient(90deg,rgba(9,26,46,.94),rgba(9,26,46,.55)),
-    url('https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=1900&q=85')
+    url('assets/images/exterior.jpg')
     center/cover;
   color:white;
 }
@@ -191,7 +191,7 @@ section{padding:95px 0}
 .property-info a{font-size:13px;font-weight:800;color:var(--blue)}
 .disclaimer{font-size:12px;color:var(--grey);margin-top:22px}
 
-/* LOCATIONS */
+/* RESIDENCE PHOTO GRID */
 .location-grid{
   display:grid;
   grid-template-columns:repeat(4,1fr);
@@ -394,6 +394,14 @@ footer a:hover{color:white}
     transition:none!important;
   }
 }
+
+/* Keep gallery visible for visitors who prefer reduced motion */
+@media(prefers-reduced-motion:reduce){
+  .gallery-grid img{
+    opacity:1;
+    transform:none;
+  }
+}
 </style>
 </head>
 
@@ -409,14 +417,15 @@ footer a:hover{color:white}
     <nav class="nav-links" id="navLinks">
       <a href="#home">Home</a>
       <a href="#accommodation">Accommodation</a>
-      <a href="#locations">Locations</a>
+      <a href="#locations">Residence spaces</a>
       <a href="#gallery">Gallery</a>
       <a href="#about">About us</a>
       <a href="#contact">Contact</a>
     </nav>
 
     <a class="nav-cta" href="#accommodation">Explore residence</a>
-    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    <button class="menu-btn" id="menuBtn"
+      aria-label="Open menu" aria-expanded="false">☰</button>
   </div>
 </header>
 
@@ -482,9 +491,8 @@ footer a:hover{color:white}
     <div class="property-grid">
 
       <article class="property-card reveal">
-        <img
-          src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=800&q=80"
-          alt="Illustrative student accommodation bedroom">
+        <img src="assets/images/bedroom-double.jpg"
+          alt="Furnished student bedroom with double bed">
 
         <div class="property-info">
           <h3>International Student Housing Durban</h3>
@@ -503,9 +511,8 @@ footer a:hover{color:white}
       </article>
 
       <article class="property-card reveal">
-        <img
-          src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80"
-          alt="Illustrative furnished accommodation">
+        <img src="assets/images/bedroom-blue.jpg"
+          alt="Student bedroom with blue bedding">
 
         <div class="property-info">
           <h3>Comfortable Student Living</h3>
@@ -522,18 +529,17 @@ footer a:hover{color:white}
       </article>
 
       <article class="property-card reveal">
-        <img
-          src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800&q=80"
-          alt="Illustrative shared living space">
+        <img src="assets/images/twin-bedroom.jpg"
+          alt="Student bedroom with two beds">
 
         <div class="property-info">
-          <h3>Convenient Student Location</h3>
-          <div class="location">Berea / Glenwood corridor</div>
+          <h3>Shared Student Living</h3>
+          <div class="location">Berea, Durban</div>
           <div class="price">Ask about availability</div>
 
           <div class="tags">
+            <span class="tag">Furnished rooms</span>
             <span class="tag">Near universities</span>
-            <span class="tag">Near shops</span>
           </div>
 
           <a href="#contact">Contact the residence →</a>
@@ -543,9 +549,9 @@ footer a:hover{color:white}
     </div>
 
     <p class="disclaimer">
-      The residence is the featured accommodation provider.
-      Additional cards describe accommodation features and are
-      not separate verified properties. Photographs are illustrative.
+      These photographs show spaces at the featured residence.
+      Room types and availability must be confirmed directly
+      with management.
     </p>
 
   </div>
@@ -616,40 +622,39 @@ footer a:hover{color:white}
   </div>
 </section>
 
-<!-- LOCATIONS -->
+<!-- RESIDENCE SPACES -->
 <section id="locations">
   <div class="container">
 
     <div class="section-heading reveal">
-      <div class="eyebrow">Explore Durban</div>
-      <h2>A convenient location in Berea.</h2>
+      <div class="eyebrow">Explore the residence</div>
+      <h2>Spaces designed for student living.</h2>
       <p>
-        The residence is situated in an area highlighted by
-        reviewers for its proximity to universities, supermarkets
-        and restaurants.
+        Take a closer look at the accommodation,
+        facilities and surroundings.
       </p>
     </div>
 
     <div class="location-grid">
 
       <div class="location-card reveal"
-        style="background-image:url('https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=600&q=80')">
-        <h3>Berea</h3>
+        style="background-image:url('assets/images/study-bedroom.jpg')">
+        <h3>Study & Living</h3>
       </div>
 
       <div class="location-card reveal"
-        style="background-image:url('https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=600&q=80')">
-        <h3>Glenwood</h3>
+        style="background-image:url('assets/images/wardrobe.jpg')">
+        <h3>Storage</h3>
       </div>
 
       <div class="location-card reveal"
-        style="background-image:url('https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=600&q=80')">
-        <h3>Musgrave</h3>
+        style="background-image:url('assets/images/kitchen.jpg')">
+        <h3>Kitchen</h3>
       </div>
 
       <div class="location-card reveal"
-        style="background-image:url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=600&q=80')">
-        <h3>Morningside</h3>
+        style="background-image:url('assets/images/outdoor-area.jpg')">
+        <h3>Outdoor Area</h3>
       </div>
 
     </div>
@@ -677,21 +682,17 @@ footer a:hover{color:white}
 
     <div class="gallery-grid" id="galleryGrid">
 
-      <img
-        src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=85"
-        alt="Illustrative student living room">
+      <img src="assets/images/bathroom.jpg"
+        alt="Residence bathroom">
 
-      <img
-        src="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?auto=format&fit=crop&w=700&q=85"
-        alt="Illustrative shared kitchen">
+      <img src="assets/images/furnished-room.jpg"
+        alt="Furnished student room">
 
-      <img
-        src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=700&q=85"
-        alt="Illustrative bedroom">
+      <img src="assets/images/window-bedroom.jpg"
+        alt="Student bedroom with window and desk">
 
-      <img
-        src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=85"
-        alt="Illustrative study space">
+      <img src="assets/images/interior-room.jpg"
+        alt="Furnished bedroom interior">
 
     </div>
 
@@ -850,7 +851,7 @@ footer a:hover{color:white}
       <div>
         <h3>Explore</h3>
         <a href="#accommodation">Accommodation</a>
-        <a href="#locations">Locations</a>
+        <a href="#locations">Residence spaces</a>
         <a href="#gallery">Gallery</a>
       </div>
 
